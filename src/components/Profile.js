@@ -1,7 +1,7 @@
 import React from "react";
 import Title from "./Title";
 import "./Profile.css";
-import profileImg from "../asset/images/plastic2.jpg";
+import profileImg from "../asset/images/profile.jpg";
 
 function Profile() {
   return (
