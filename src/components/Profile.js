@@ -7,7 +7,7 @@ function Profile() {
   return (
     <section id="profile">
       <Title name="프로필" lan="kor" size={30} color="#000" />
-      <p>소통하는 개발자 어쩌구입니다.</p>
+      <p>동료와의, 사용자와의 "소통"을 사랑하는 개발자입니다.</p>
       <div className="profile-content">
         <div className="profile-image">
           <img src={profileImg} alt="프로필 사진" />

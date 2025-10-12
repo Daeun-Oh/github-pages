@@ -1,14 +1,14 @@
-import {
-  useLayoutEffect,
-  useRef,
-  useCallback,
-  useState,
-} from "react";
+import { useLayoutEffect, useRef, useCallback, useState } from "react";
 import Lenis from "lenis";
 import "./ScrollStack.css";
 
-export const ScrollStackItem = ({ children, itemClassName = "" }) => (
-  <div className={`scroll-stack-card ${itemClassName}`.trim()}>{children}</div>
+export const ScrollStackItem = ({ children, itemClassName = "", ...props }) => (
+  <div
+    className={`scroll-stack-card ${itemClassName}`.trim()}
+    {...props} // ← onClick, style, etc. 모두 전달
+  >
+    {children}
+  </div>
 );
 
 const ScrollStack = ({
