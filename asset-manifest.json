@@ -1,17 +1,21 @@
 {
   "files": {
-    "main.css": "/my-portfolio/static/css/main.d2cd2864.css",
-    "main.js": "/my-portfolio/static/js/main.d078514a.js",
+    "main.css": "/my-portfolio/static/css/main.182f451d.css",
+    "main.js": "/my-portfolio/static/js/main.bced677a.js",
     "static/js/453.438d9e50.chunk.js": "/my-portfolio/static/js/453.438d9e50.chunk.js",
+    "static/media/vinllage.gif": "/my-portfolio/static/media/vinllage.9030c845a59eea2d9c16.gif",
+    "static/media/blockers.png": "/my-portfolio/static/media/blockers.485171d6a1a472617ffd.png",
+    "static/media/suppliesOfToday.png": "/my-portfolio/static/media/suppliesOfToday.befb885f57b381d12b16.png",
+    "static/media/fbwg.png": "/my-portfolio/static/media/fbwg.4801b77a6b92f4a4e156.png",
+    "static/media/profile.jpg": "/my-portfolio/static/media/profile.7a1c66399d66279b4a2f.jpg",
     "static/media/moodify.png": "/my-portfolio/static/media/moodify.fa743563d9b4f4a71127.png",
-    "static/media/plastic2.jpg": "/my-portfolio/static/media/plastic2.ddbd64e13ed5a79ff3d8.jpg",
     "index.html": "/my-portfolio/index.html",
-    "main.d2cd2864.css.map": "/my-portfolio/static/css/main.d2cd2864.css.map",
-    "main.d078514a.js.map": "/my-portfolio/static/js/main.d078514a.js.map",
+    "main.182f451d.css.map": "/my-portfolio/static/css/main.182f451d.css.map",
+    "main.bced677a.js.map": "/my-portfolio/static/js/main.bced677a.js.map",
     "453.438d9e50.chunk.js.map": "/my-portfolio/static/js/453.438d9e50.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.d2cd2864.css",
-    "static/js/main.d078514a.js"
+    "static/css/main.182f451d.css",
+    "static/js/main.bced677a.js"
   ]
 }
